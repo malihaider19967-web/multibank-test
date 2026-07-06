@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "Wireless Mouse",
+        "price": 25.00,
+        "type": "physical",
+        "description": "Wireless mouse with ergonomic design and long battery life.",
+    },
+    {
+        "id": 2,
+        "name": "Windows 10 Pro License",
+        "price": 100.00,
+        "type": "digital",
+        "description": "Windows 10 Pro software license.",
+    }
+]
